@@ -7,6 +7,7 @@
 // Private helpers
 // ---------------------------------------------------------------------------
 
+
 bool AclManager::matchKeyPattern(const std::string& pattern, const std::string& key) const {
     // "*" matches everything
     if (pattern == "*") return true;

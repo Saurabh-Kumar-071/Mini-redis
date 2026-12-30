@@ -23,8 +23,9 @@ bool AclManager::matchKeyPattern(const std::string& pattern, const std::string& 
            key.compare(0, prefix.size(), prefix) == 0;
 }
 
+
 // ---------------------------------------------------------------------------
-// Public API
+// Public API 
 // ---------------------------------------------------------------------------
 
 void AclManager::addUser(const std::string& username,
